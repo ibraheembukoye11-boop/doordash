@@ -1,0 +1,96 @@
+
+
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Ope {
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://img.cdn4dd.com/cdn-cgi/image/fit=cover,format=auto,quality=60/https://cdn.doordash.com/managed/consumer/seo/home/hero_v3/hero_desktop.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.Up {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+
+.Top button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+
+.Sodiq {
+    text-align: center;
+    margin-top: 140px;
+    color: white;
+}
+
+.Sodiq h1 {
+    margin-bottom: 25px;
+}
+
+.Sodiq h2 {
+    font-size: 35px;
+}
+
+.Sodiq p {
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.Sadiq {
+    display: flex;
+    justify-content: center;
+}
+
+.Sadiq input {
+    width: 400px;
+    padding: 18px;
+    border: none;
+    border-radius: 25px;
+}
+
+.Sadiq button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 50%;
+    background: red;
+    color: white;
+    margin-left: -45px;
+}
+
+.Sadiq2 {
+    margin-top: 20px;
+}
+
+.Sadiq2 button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.Hack {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    padding: 1px;
+    text-align: center;
+}
+
+.Hack a {
+    color: black;
+    margin-left: 20px;
+}
